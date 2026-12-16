@@ -77,7 +77,7 @@ def check_auth():
 
 <div class="footer">
     <a href="https://www.facebook.com/sakibhossain.tahmid" target="_blank">Facebook</a>
-    <a href="https://www.instagram.com/_sakib_000001" target="_blank">Instagram</a>
+    <a href="https://www.instagram.com/_shakib_ht" target="_blank">Instagram</a>
     <a href="https://x.com/_sakib_00000001" target="_blank">X</a>
     <a href="https://github.com/shakib-ht" target="_blank">GitHub</a>
     <a href="mailto:sakibhossaintahmid@gmail.com">Email</a>
@@ -141,7 +141,7 @@ def social_links():
         <a class='fb' href='https://www.facebook.com/sakibhossain.tahmid' target='_blank'>
             <i class='fab fa-facebook'></i> 
         </a> 
-        <a class='insta' href='https://www.instagram.com/_sakib_000001' target='_blank'>
+        <a class='insta' href='https://www.instagram.com/_shakib_ht' target='_blank'>
             <i class='fab fa-instagram'></i> 
         </a> 
         <a class='github' href='https://github.com/shakib-ht' target='_blank'>
