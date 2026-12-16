@@ -10,7 +10,7 @@
 **Content Source:** [here](#resources)
 
 <p align="center">
-  <img src="https://github.com/sakib-12345/HSC-study-webapp/blob/main/webapp_icon.png" alt="HSC Study WebApp Logo" width="200">
+  <img src="https://github.com/shakib-ht/HSC-study-webapp/blob/main/webapp_icon.png" alt="HSC Study WebApp Logo" width="200">
 </p>
 
 
@@ -106,7 +106,7 @@ HSC-study-webapp/
 ### Clone the Repository
 
 ```
-git clone https://github.com/sakib-12345/HSC-study-webapp.git
+git clone https://github.com/shakib-ht/HSC-study-webapp.git
 ```
 
 ### Navigate to the Project Directory

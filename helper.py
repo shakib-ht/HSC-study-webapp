@@ -32,7 +32,7 @@ def check_auth():
             </style>
             """
     st.markdown(hide_st_style, unsafe_allow_html=True)
-    PNG_URL = "https://github.com/sakib-12345/HSC-study-webapp/blob/main/webapp_icon.png?raw=true"
+    PNG_URL = "https://github.com/shakib-ht/HSC-study-webapp/blob/main/webapp_icon.png?raw=true"
 
     st.title(f"![icon]({PNG_URL}) HSC Study WebApp")
     st.caption("Updating the web. Please visit after 24 hours.")
@@ -79,7 +79,7 @@ def check_auth():
     <a href="https://www.facebook.com/sakibhossain.tahmid" target="_blank">Facebook</a>
     <a href="https://www.instagram.com/_sakib_000001" target="_blank">Instagram</a>
     <a href="https://x.com/_sakib_00000001" target="_blank">X</a>
-    <a href="https://github.com/sakib-12345" target="_blank">GitHub</a>
+    <a href="https://github.com/shakib-ht" target="_blank">GitHub</a>
     <a href="mailto:sakibhossaintahmid@gmail.com">Email</a>
 </div>
 """, unsafe_allow_html=True)
@@ -144,7 +144,7 @@ def social_links():
         <a class='insta' href='https://www.instagram.com/_sakib_000001' target='_blank'>
             <i class='fab fa-instagram'></i> 
         </a> 
-        <a class='github' href='https://github.com/sakib-12345' target='_blank'>
+        <a class='github' href='https://github.com/shakib-ht' target='_blank'>
             <i class='fab fa-github'></i> 
         </a> 
         <a class='email' href='mailto:sakibhossaintahmid@gmail.com'>

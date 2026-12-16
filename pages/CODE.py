@@ -4,7 +4,7 @@ from data import subjects
 from pathlib import Path
 
 st.markdown("# <span style=\"color:#c084fc;\">Project Source Code</span>", unsafe_allow_html=True)
-st.markdown("OPEN IN GITHUB [CLICK HERE](https://github.com/sakib-12345/HSC-study-webapp)", unsafe_allow_html=True)
+st.markdown("OPEN IN GITHUB [CLICK HERE](https://github.com/shakib-ht/HSC-study-webapp)", unsafe_allow_html=True)
 st.write("")
 st.write("")
 st.write("### 🔧 File Structure")
@@ -79,4 +79,4 @@ with st.expander("⚙ .streamlit/config.toml", expanded=False):
 st.write("")
 st.write("")
 st.write("### Or, Clone and Run")
-st.code("git clone https://github.com/sakib-12345/HSC-study-webapp.git")
+st.code("git clone https://github.com/shakib-ht/HSC-study-webapp.git")
