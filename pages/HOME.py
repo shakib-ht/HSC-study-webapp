@@ -20,7 +20,7 @@ with e2:
     if st.button("About", use_container_width=True):
         st.switch_page("pages/ABOUT.py")
 
-URL = "https://github.com/sakib-12345/HSC-study-webapp/blob/main/click.png?raw=true"
+URL = "https://github.com/shakib-ht/HSC-study-webapp/blob/main/click.png?raw=true"
 
 
 st.write("")
